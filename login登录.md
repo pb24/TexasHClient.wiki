@@ -19,10 +19,4 @@ message Login_C_2 {
 message Login_S_2 {  
 　　required int32 id=1;  
 }  
-  
-message TempLogin_C_3 {  
-  
-}  
-message TempLogin_S_3 {  
-  
-}  
+   
